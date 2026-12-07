@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="theme-color" content="#111111">
+		<meta name="description" content="Descubre los eventos de La Brasa Club y comparte buenos momentos alrededor de la parrilla.">
+		<title>Eventos | La Brasa Club</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+		<link rel="stylesheet" href="styles.css">
+		<script src="scrypt.js" defer></script>
+		<script src="scryptevent.js" defer></script>
+	</head>
+	<body>
+		<header class="site-header">
+			<a class="wordmark" href="index.html#inicio" aria-label="La Brasa Club, inicio">LA BRASA<span>CLUB</span></a>
+			<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+				<span></span><span></span>
+			</button>
+			<nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+				<a href="menu.html">Menú</a>
+				<a href="catalogo2.html">Catálogo</a>
+				<a href="events.html" aria-current="page">Eventos</a>
+				<a href="index.html#platillos">Platillos</a>
+				<a href="index.html#bebidas">Bebidas</a>
+				<a href="index.html#ubicacion">Ubicación</a>
+				<a href="index.html#horarios">Horarios</a>
+				<a href="index.html#instalaciones">Instalaciones</a>
+				<a href="index.html#historia">Historia</a>
+				<a href="ux.html">Experiencia de usuario</a>
+				<a href="prueba2.html">Prueba2</a>
+				<a href="responsive.html">Responsive</a>
+				<a href="adaptable.html">Adaptable</a>
+				<a href="Manipulacio%CC%81n%20del%20DOM.html">DOM</a>
+				<a class="nav-cta" href="index.html#ubicacion">Ven a visitarnos <span aria-hidden="true">↗</span></a>
+			</nav>
+		</header>
+
+		<main>
+			<section class="hero" id="inicio" aria-labelledby="hero-title">
+				<img class="hero-image" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=2200&q=88" alt="Interior acogedor de un restaurante" fetchpriority="high">
+				<div class="hero-content">
+					<p class="eyebrow"><span></span> Buenos momentos, alrededor de la mesa</p>
+					<h1 id="hero-title">NOS VEMOS<br>EN EL <em>EVENTO.</em></h1>
+					<p class="hero-slogan">Buenas hamburguesas. Buena gente.</p>
+					<div class="hero-bottom">
+						<p>Reúne a tu gente y comparte<br>una buena ocasión con nosotros.</p>
+						<a class="round-link" href="#proximos-eventos" aria-label="Ver eventos">↓</a>
+					</div>
+				</div>
+				<p class="hero-stamp">BUENA<br>COMIDA<br>Y BUENA GENTE</p>
+				<a class="hero-side-link" href="index.html#historia">Conoce nuestra historia <span aria-hidden="true">↗</span></a>
+			</section>
+
+			<section class="ticker" aria-label="Nuestro lema">
+				<div class="ticker-track"><span>CARNE REAL</span><i>✳</i><span>FUEGO LENTO</span><i>✳</i><span>BUEN HUMOR</span><i>✳</i><span>CARNE REAL</span><i>✳</i><span>FUEGO LENTO</span><i>✳</i><span>BUEN HUMOR</span></div>
+			</section>
+
+			<section class="menu-section section-wrap" id="proximos-eventos" aria-labelledby="events-title">
+				<div class="section-heading">
+					<div>
+						<p class="eyebrow dark-eyebrow">Celebremos juntos</p>
+						<h2 id="events-title">BUENOS PLANES.<br><span>MEJOR COMPAÑÍA.</span></h2>
+					</div>
+					<p>Estamos preparando nuevas ocasiones para reunirnos. Vuelve pronto para descubrir lo que viene.</p>
+				</div>
+				<div class="row justify-content-center">
+					<div class="col-12 col-md-8 col-lg-6">
+						<article class="card bg-dark text-white border-warning" id="event-card">
+							<img class="card-img-top" id="event-image" src="media/tequila.jpg" alt="Botella de tequila para celebrar" loading="lazy">
+							<div class="card-body">
+								<p class="eyebrow">La Brasa Club</p>
+								<h3 class="card-title" id="event-title">PRÓXIMAMENTE</h3>
+								<p class="card-text mb-4" id="event-text">Muy pronto compartiremos más información sobre nuestros próximos eventos.</p>
+								<button class="event-button" id="event-button" type="button">Evento</button>
+							</div>
+						</article>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<a class="wordmark footer-mark" href="index.html#inicio">LA BRASA<span>CLUB</span></a>
+			<p>BUENAS HAMBURGUESAS.<br>BUENA GENTE.</p>
+			<span>© <span id="year"></span> LA BRASA CLUB</span>
+			<a href="index.html#inicio" class="back-top">VOLVER ARRIBA ↑</a>
+		</footer>
+	</body>
+</html>

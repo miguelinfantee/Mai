@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="theme-color" content="#111111">
+		<meta name="description" content="La Brasa Club, una experiencia pensada para cualquier pantalla.">
+		<title>Adaptable | La Brasa Club</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+		<link rel="stylesheet" href="styles.css">
+		<script src="scrypt.js" defer></script>
+	</head>
+	<body>
+		<header class="site-header">
+			<a class="wordmark" href="index.html#inicio" aria-label="La Brasa Club, inicio">LA BRASA<span>CLUB</span></a>
+			<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+				<span></span><span></span>
+			</button>
+			<nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+				<a href="menu.html">Menú</a>
+				<a href="catalogo2.html">Catálogo</a>
+				<a href="events.html">Eventos</a>
+				<a href="index.html#platillos">Platillos</a>
+				<a href="index.html#bebidas">Bebidas</a>
+				<a href="index.html#ubicacion">Ubicación</a>
+				<a href="index.html#horarios">Horarios</a>
+				<a href="index.html#instalaciones">Instalaciones</a>
+				<a href="index.html#historia">Historia</a>
+				<a href="ux.html">Experiencia de usuario</a>
+				<a href="prueba2.html">Prueba2</a>
+				<a href="responsive.html">Responsive</a>
+				<a href="#inicio" aria-current="page">Adaptable</a>
+				<a href="#evidencias">Portafolio</a>
+				<a class="nav-cta" href="index.html#ubicacion">Ven a visitarnos <span aria-hidden="true">↗</span></a>
+			</nav>
+		</header>
+
+		<main>
+			<section class="hero" id="inicio" aria-labelledby="hero-title">
+				<img class="hero-image" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=2200&q=88" alt="Hamburguesa a la parrilla con queso, lechuga y tomate" fetchpriority="high">
+				<div class="hero-content">
+					<p class="eyebrow"><span></span> La misma experiencia, en cualquier dispositivo</p>
+					<h1 id="hero-title">BUENAS<br>EN TODAS<br><em>PARTES.</em></h1>
+					<p class="hero-slogan">La Brasa Club se adapta a ti.</p>
+					<div class="hero-bottom">
+						<p>Descubre el sabor y el lugar<br>desde la pantalla que prefieras.</p>
+						<a class="round-link" href="#contenido" aria-label="Ir al contenido">↓</a>
+					</div>
+				</div>
+				<p class="hero-stamp">BUENAS<br>HAMBURGUESAS<br>EN CUALQUIER LUGAR</p>
+				<a class="hero-side-link" href="index.html#historia">Conoce nuestra historia <span aria-hidden="true">↗</span></a>
+			</section>
+
+			<section class="ticker" aria-label="Nuestro lema">
+				<div class="ticker-track"><span>CARNE REAL</span><i>✳</i><span>FUEGO LENTO</span><i>✳</i><span>BUEN HUMOR</span><i>✳</i><span>CARNE REAL</span><i>✳</i><span>FUEGO LENTO</span><i>✳</i><span>BUEN HUMOR</span></div>
+			</section>
+
+			<section class="py-5" aria-label="Prueba de columnas adaptables">
+				<div class="container">
+					<div class="row">
+						<div class="col-12 col-md-6 col-lg-4 bg-primary text-white text-center p-3">
+							Columna 1
+						</div>
+						<div class="col-12 col-md-6 col-lg-4 bg-secondary text-white text-center p-3">
+							Columna 2
+						</div>
+						<div class="col-12 col-md-12 col-lg-4 bg-success text-white text-center p-3">
+							Columna 3
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="menu-section section-wrap" id="contenido">
+				<div class="section-heading">
+					<div><p class="eyebrow dark-eyebrow">Una experiencia adaptable</p><h2>NUESTRO MENÚ<br><span>POR CATEGORÍA.</span></h2></div>
+					<p>Explora los platillos de La Brasa Club. Las columnas se reorganizan según el tamaño de tu pantalla.</p>
+				</div>
+				<div class="adaptable-menu">
+					<section class="adaptable-menu-category" aria-labelledby="hamburguesas-title">
+						<h3 class="adaptable-category-heading" id="hamburguesas-title">Hamburguesas</h3>
+						<div class="row g-3">
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Clásica</h4><p class="catalog-category-empty">Carne de res 150 g, lechuga, jitomate, cebolla y aderezo de la casa</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Doble Clásica</h4><p class="catalog-category-empty">Doble carne 300 g con queso americano y pepinillos</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Cheeseburger</h4><p class="catalog-category-empty">Carne 150 g con doble queso cheddar derretido</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Bacon BBQ</h4><p class="catalog-category-empty">Carne, tocino crujiente, aros de cebolla y salsa BBQ ahumada</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Hawaiana</h4><p class="catalog-category-empty">Carne, jamón, piña asada y queso manchego</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Mexicana</h4><p class="catalog-category-empty">Carne, guacamole, jalapeño asado, queso Oaxaca y chipotle</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Champiñones y Suizo</h4><p class="catalog-category-empty">Carne, champiñones salteados y queso suizo</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Blue Cheese</h4><p class="catalog-category-empty">Carne, queso azul, cebolla caramelizada y arúgula</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Crispy Chicken Burger</h4><p class="catalog-category-empty">Pechuga empanizada, col morada y mayo picante</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Vegetariana Portobello</h4><p class="catalog-category-empty">Portobello a la parrilla, queso de cabra y pesto</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Smash Burger</h4><p class="catalog-category-empty">Dos carnes aplastadas, queso americano y salsa smash</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Habanero Fire</h4><p class="catalog-category-empty">Carne, queso pepper jack, salsa de habanero y tocino</p></article></div>
+						</div>
+					</section>
+
+					<section class="adaptable-menu-category" aria-labelledby="pollo-title">
+						<h3 class="adaptable-category-heading" id="pollo-title">Pollo y Alitas</h3>
+						<div class="row g-3">
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Alitas BBQ (8 pz)</h4><p class="catalog-category-empty">Alitas bañadas en salsa BBQ con aderezo ranch</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Alitas Buffalo (8 pz)</h4><p class="catalog-category-empty">Salsa buffalo clásica con apio y aderezo</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Alitas Mango Habanero (8 pz)</h4><p class="catalog-category-empty">Dulce y picosa, con zanahoria y apio</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Alitas Parmesano Ajo (8 pz)</h4><p class="catalog-category-empty">Salsa de ajo con queso parmesano</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Boneless (10 pz)</h4><p class="catalog-category-empty">Trozos de pechuga empanizada con salsa a elegir</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Tenders de Pollo (5 pz)</h4><p class="catalog-category-empty">Tiras de pechuga crujientes con dip de miel mostaza</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Nuggets (10 pz)</h4><p class="catalog-category-empty">Nuggets caseros con dip a elegir</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Sándwich de Pollo Grill</h4><p class="catalog-category-empty">Pechuga a la parrilla, lechuga y chipotle</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Wrap de Pollo Crispy</h4><p class="catalog-category-empty">Tortilla de harina, pollo crujiente, lechuga y ranch</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Ensalada César con Pollo</h4><p class="catalog-category-empty">Lechuga romana, crutones, parmesano y pollo grill</p></article></div>
+						</div>
+					</section>
+
+					<section class="adaptable-menu-category" aria-labelledby="acompanamientos-title">
+						<h3 class="adaptable-category-heading" id="acompanamientos-title">Acompañamientos</h3>
+						<div class="row g-3">
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Papas Fritas</h4><p class="catalog-category-empty">Papas a la francesa con sal de mar</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Papas Gajo</h4><p class="catalog-category-empty">Papas en gajo sazonadas con especias</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Papas Loaded</h4><p class="catalog-category-empty">Papas con queso cheddar, tocino y cebollín</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Aros de Cebolla</h4><p class="catalog-category-empty">Aros empanizados con aderezo chipotle</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Camote Frito</h4><p class="catalog-category-empty">Tiras de camote con dip de chipotle</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Papas Trufadas</h4><p class="catalog-category-empty">Papas con aceite de trufa y parmesano</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Nachos con Queso</h4><p class="catalog-category-empty">Totopos con queso cheddar, jalapeño y pico de gallo</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Dedos de Queso (6 pz)</h4><p class="catalog-category-empty">Mozzarella empanizada con salsa marinara</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Elote en Vaso</h4><p class="catalog-category-empty">Elote con mayonesa, queso y chile piquín</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Ensalada de Col</h4><p class="catalog-category-empty">Col fresca con zanahoria y aderezo cremoso</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Frijoles Charros</h4><p class="catalog-category-empty">Frijoles con tocino y chorizo</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Jalapeños Rellenos (5 pz)</h4><p class="catalog-category-empty">Rellenos de queso crema, envueltos en tocino</p></article></div>
+						</div>
+					</section>
+
+					<section class="adaptable-menu-category" aria-labelledby="bebidas-title">
+						<h3 class="adaptable-category-heading" id="bebidas-title">Bebidas</h3>
+						<div class="row g-3">
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Refresco</h4><p class="catalog-category-empty">Cola, lima-limón o naranja (355 ml)</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Limonada Natural</h4><p class="catalog-category-empty">Limonada fresca con hielo</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Naranjada</h4><p class="catalog-category-empty">Jugo de naranja con agua mineral</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Agua de Jamaica</h4><p class="catalog-category-empty">Agua fresca de jamaica, vaso 500 ml</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Agua de Horchata</h4><p class="catalog-category-empty">Agua fresca de horchata, vaso 500 ml</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Té Helado</h4><p class="catalog-category-empty">Té negro con limón y durazno</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Cerveza Nacional</h4><p class="catalog-category-empty">Botella 355 ml</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Cerveza Artesanal</h4><p class="catalog-category-empty">Selección de la casa, botella 355 ml</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Michelada</h4><p class="catalog-category-empty">Cerveza preparada con limón, salsas y escarchado de chile</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Café Americano</h4><p class="catalog-category-empty">Café de olla o americano</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Agua Embotellada</h4><p class="catalog-category-empty">600 ml</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Limonada Mineral</h4><p class="catalog-category-empty">Limonada con agua mineral y hierbabuena</p></article></div>
+						</div>
+					</section>
+
+					<section class="adaptable-menu-category" aria-labelledby="malteadas-title">
+						<h3 class="adaptable-category-heading" id="malteadas-title">Malteadas</h3>
+						<div class="row g-3">
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Vainilla</h4><p class="catalog-category-empty">Helado de vainilla con crema batida</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Chocolate</h4><p class="catalog-category-empty">Helado de chocolate con salsa de chocolate</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Fresa</h4><p class="catalog-category-empty">Helado de fresa con trozos de fruta</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Oreo</h4><p class="catalog-category-empty">Con galleta Oreo triturada</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Cajeta</h4><p class="catalog-category-empty">Con cajeta de Celaya y nuez</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Café</h4><p class="catalog-category-empty">Helado de vainilla con espresso</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Mazapán</h4><p class="catalog-category-empty">Con mazapán de la rosa y crema batida</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Nutella</h4><p class="catalog-category-empty">Con crema de avellana y topping de avellanas</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Plátano y Nuez</h4><p class="catalog-category-empty">Plátano natural con nuez picada</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Caramelo Salado</h4><p class="catalog-category-empty">Salsa de caramelo con un toque de sal de mar</p></article></div>
+						</div>
+					</section>
+
+					<section class="adaptable-menu-category" aria-labelledby="postres-title">
+						<h3 class="adaptable-category-heading" id="postres-title">Postres</h3>
+						<div class="row g-3">
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Brownie con Helado</h4><p class="catalog-category-empty">Brownie tibio con helado de vainilla</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Cheesecake</h4><p class="catalog-category-empty">Rebanada con salsa de frutos rojos</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Pay de Limón</h4><p class="catalog-category-empty">Rebanada con merengue</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Churros con Cajeta</h4><p class="catalog-category-empty">6 churros con azúcar y canela</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Helado (2 bolas)</h4><p class="catalog-category-empty">Vainilla, chocolate o fresa</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Banana Split</h4><p class="catalog-category-empty">Plátano, 3 bolas de helado, crema y cerezas</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Flan Napolitano</h4><p class="catalog-category-empty">Flan casero con caramelo</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Pastel de Chocolate</h4><p class="catalog-category-empty">Rebanada húmeda con ganache</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Galleta Gigante</h4><p class="catalog-category-empty">Galleta con chispas de chocolate y helado</p></article></div>
+							<div class="col-12 col-md-6 col-lg-4"><article class="catalog-category-card"><h4>Manzana Empanizada</h4><p class="catalog-category-empty">Manzana frita con canela y helado</p></article></div>
+						</div>
+					</section>
+				</div>
+			</section>
+
+			<section class="container py-5" id="evidencias" aria-labelledby="evidencias-title">
+				<p class="eyebrow">Prácticas de manipulación del DOM</p>
+				<h2 id="evidencias-title" class="mb-4">PORTAFOLIO DE EVIDENCIAS.</h2>
+				<div class="row g-4">
+					<div class="col-md-4">
+						<article class="catalog-category-card">
+							<span class="catalog-category-label">ACTIVIDAD 01</span>
+							<h3>Banner promocional</h3>
+							<p>Se selecciona el banner por su ID con <code>getElementById</code> y se aplica la clase Bootstrap <code>bg-warning</code>.</p>
+							<a class="text-link" href="index.html#banner">Ver en la página <span aria-hidden="true">↗</span></a>
+						</article>
+					</div>
+					<div class="col-md-4">
+						<article class="catalog-category-card">
+							<span class="catalog-category-label">ACTIVIDAD 02</span>
+							<h3>Opiniones de clientes</h3>
+							<p>Se crean testimonios VIP y se practican <code>getElementsByClassName</code> y <code>getElementsByTagName</code> para aplicar estilos.</p>
+							<a class="text-link" href="index.html#testimonios">Ver en la página <span aria-hidden="true">↗</span></a>
+						</article>
+					</div>
+					<div class="col-md-4">
+						<article class="catalog-category-card">
+							<span class="catalog-category-label">ACTIVIDAD 03</span>
+							<h3>Formulario de opinión</h3>
+							<p>Se practican <code>querySelector</code>, <code>querySelectorAll</code> y <code>getElementsByName</code> en los campos y botones.</p>
+							<a class="text-link" href="index.html#formulario-contacto">Ver en la página <span aria-hidden="true">↗</span></a>
+						</article>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<a class="wordmark footer-mark" href="index.html#inicio" aria-label="La Brasa Club, inicio">LA BRASA<span>CLUB</span></a>
+			<p>BUENAS HAMBURGUESAS.<br>BUENA GENTE.</p>
+			<span>© <span id="year"></span> LA BRASA CLUB</span>
+			<a href="index.html#inicio" class="back-top">VOLVER AL INICIO ↑</a>
+		</footer>
+	</body>
+</html>

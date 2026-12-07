@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="theme-color" content="#111111">
+		<meta name="description" content="Conoce el menú de La Brasa Club: hamburguesas a la parrilla y papas de la casa.">
+		<title>Menú | La Brasa Club</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+		<link rel="stylesheet" href="styles.css">
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYz0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+		<script src="scrypt.js" defer></script>
+	</head>
+	<body>
+		<header class="site-header">
+			<a class="wordmark" href="index.html#inicio" aria-label="La Brasa Club, inicio">LA BRASA<span>CLUB</span></a>
+			<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+				<span></span><span></span>
+			</button>
+			<nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+				<a href="menu.html" aria-current="page">Menú</a>
+				<a href="events.html">Eventos</a>
+				<a href="index.html#platillos">Platillos</a>
+				<a href="index.html#bebidas">Bebidas</a>
+				<a href="index.html#ubicacion">Ubicación</a>
+				<a href="index.html#horarios">Horarios</a>
+				<a href="index.html#instalaciones">Instalaciones</a>
+				<a href="index.html#historia">Historia</a>
+				<a href="prueba2.html">Prueba2</a>
+				<a href="responsive.html">Responsive</a>
+				<a class="nav-cta" href="index.html#ubicacion">Ven a visitarnos <span aria-hidden="true">↗</span></a>
+			</nav>
+		</header>
+
+		<main>
+			<section class="hero" id="inicio" aria-labelledby="hero-title">
+				<img class="hero-image" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=2200&q=88" alt="Hamburguesa a la parrilla con queso, lechuga y tomate" fetchpriority="high">
+				<div class="hero-content">
+					<p class="eyebrow"><span></span> Hecho al fuego, servido con ganas</p>
+					<h1 id="hero-title">NUESTRO<br><em>MENÚ.</em></h1>
+					<p class="hero-slogan">Buenas hamburguesas. Buena gente.</p>
+					<div class="hero-bottom">
+						<p>Encuentra tu favorita<br>y deja que la parrilla haga lo suyo.</p>
+						<a class="round-link" href="#platillos" aria-label="Ver el menú">↓</a>
+					</div>
+				</div>
+				<p class="hero-stamp">HECHO<br>CON FUEGO<br>DESDE 2014</p>
+				<a class="hero-side-link" href="index.html#historia">Conoce nuestra historia <span aria-hidden="true">↗</span></a>
+			</section>
+
+			<section class="ticker" aria-label="Nuestro lema">
+				<div class="ticker-track"><span>CARNE REAL</span><i>✳</i><span>FUEGO LENTO</span><i>✳</i><span>BUEN HUMOR</span><i>✳</i><span>CARNE REAL</span><i>✳</i><span>FUEGO LENTO</span><i>✳</i><span>BUEN HUMOR</span></div>
+			</section>
+
+			<section class="menu-section section-wrap" id="platillos">
+				<div class="section-heading">
+					<div><p class="eyebrow dark-eyebrow">Sin atajos, sin drama</p><h2>EL MENÚ<br><span>VA EN SERIO.</span></h2></div>
+					<p>Ingredientes de verdad, combinaciones que funcionan y el punto exacto de la parrilla. Lo demás sobra.</p>
+				</div>
+				<button class="specials-trigger" type="button" data-bs-toggle="offcanvas" data-bs-target="#daily-specials" aria-controls="daily-specials">
+					<strong class="badge bg-danger text-white rounded-pill">Oferta especial</strong>
+					Especiales del día <span aria-hidden="true">↗</span>
+				</button>
+				<div class="menu-search">
+					<label for="menu-search-input">Busca en el menú</label>
+					<input id="menu-search-input" type="search" placeholder="Ej. cheddar, tocino..." autocomplete="off" aria-describedby="menu-search-status">
+					<p id="menu-search-status" aria-live="polite">6 opciones en el menú</p>
+				</div>
+				<div class="menu-tabs">
+					<ul class="nav nav-tabs menu-tabs-list" id="menu-tabs" role="tablist" aria-label="Categorías del menú">
+						<li class="nav-item" role="presentation">
+							<button class="nav-link active" id="tab-entradas" data-bs-toggle="tab" data-bs-target="#panel-entradas" type="button" role="tab" aria-controls="panel-entradas" aria-selected="true"><span>01</span> Entradas</button>
+						</li>
+						<li class="nav-item" role="presentation">
+							<button class="nav-link" id="tab-plato-fuerte" data-bs-toggle="tab" data-bs-target="#panel-plato-fuerte" type="button" role="tab" aria-controls="panel-plato-fuerte" aria-selected="false"><span>02</span> Plato fuerte</button>
+						</li>
+						<li class="nav-item" role="presentation">
+							<button class="nav-link" id="tab-bebidas" data-bs-toggle="tab" data-bs-target="#panel-bebidas" type="button" role="tab" aria-controls="panel-bebidas" aria-selected="false"><span>03</span> Bebidas</button>
+						</li>
+						<li class="nav-item" role="presentation">
+							<button class="nav-link" id="tab-postres" data-bs-toggle="tab" data-bs-target="#panel-postres" type="button" role="tab" aria-controls="panel-postres" aria-selected="false"><span>04</span> Postres</button>
+						</li>
+					</ul>
+					<div class="tab-content menu-tab-content" id="menu-tab-content">
+						<div class="tab-pane fade show active" id="panel-entradas" role="tabpanel" aria-labelledby="tab-entradas" tabindex="0">
+							<div class="menu-grid">
+								<article class="menu-item">
+									<img class="menu-media" src="media/papasdelacasa.jpeg" alt="Papas de la casa con acompañamientos" loading="lazy">
+									<span class="badge bg-success text-white mb-2">Para compartir</span>
+									<div class="item-meta"><h3>Papas de la casa</h3><span class="text-warning">$89</span></div>
+									<p>Doradas, con sal de romero. Pide una para ti y otra para la mesa.</p>
+									<span class="item-number">01</span>
+								</article>
+							</div>
+						</div>
+						<div class="tab-pane fade" id="panel-plato-fuerte" role="tabpanel" aria-labelledby="tab-plato-fuerte" tabindex="0">
+							<div class="menu-grid">
+								<article class="menu-item menu-featured">
+									<img class="menu-media" src="media/hamburguesa.jpeg" alt="Hamburguesa a la parrilla" loading="lazy">
+									<span class="badge bg-warning text-dark mb-2">Clásico de la casa</span>
+									<div class="item-meta"><h3>La Brasa</h3><span class="text-warning">$189</span></div>
+									<p>Doble carne, cheddar, cebolla caramelizada y nuestra salsa de la casa.</p>
+									<span class="item-number">01</span>
+								</article>
+								<article class="menu-item">
+									<img class="menu-media" src="media/ahumada.jpeg" alt="Hamburguesa La Ahumada con papas" loading="lazy">
+									<span class="badge bg-danger text-white mb-2">Sabor ahumado</span>
+									<div class="item-meta"><h3>La Ahumada</h3><span class="text-warning">$215</span></div>
+									<p>Carne a la parrilla, tocino crujiente, queso suizo y mayo de chipotle.</p>
+									<span class="item-number">02</span>
+								</article>
+							</div>
+						</div>
+						<div class="tab-pane fade" id="panel-bebidas" role="tabpanel" aria-labelledby="tab-bebidas" tabindex="0">
+							<div class="menu-grid">
+								<article class="menu-item">
+									<img class="menu-media" src="media/bebida%201.png" alt="Refresco de cola con hielo" loading="lazy">
+									<span class="badge bg-primary text-white mb-2">Bien frío</span>
+									<div class="item-meta"><h3>Refresco</h3></div>
+									<p>Frío y burbujeante, ideal para acompañar.</p>
+									<span class="item-number">01</span>
+								</article>
+								<article class="menu-item">
+									<img class="menu-media" src="media/malteada.jpeg" alt="Malteada de chocolate con crema" loading="lazy">
+									<span class="badge bg-warning text-dark mb-2">Hecha al momento</span>
+									<div class="item-meta"><h3>Malteada</h3></div>
+									<p>Espesa, cremosa y hecha para disfrutar sin prisa.</p>
+									<span class="item-number">02</span>
+								</article>
+								<article class="menu-item">
+									<img class="menu-media" src="media/bebida%203.png" alt="Limonada con limón y hierbabuena" loading="lazy">
+									<span class="badge bg-success text-white mb-2">Cítrica y fresca</span>
+									<div class="item-meta"><h3>Limonada</h3></div>
+									<p>Hecha al momento para bajar el fuego.</p>
+									<span class="item-number">03</span>
+								</article>
+							</div>
+						</div>
+						<div class="tab-pane fade menu-empty-state" id="panel-postres" role="tabpanel" aria-labelledby="tab-postres" tabindex="0">
+							<p class="eyebrow dark-eyebrow">Próximamente</p>
+							<h3>Algo dulce para cerrar</h3>
+							<p>Estamos preparando esta sección.</p>
+						</div>
+					</div>
+				</div>
+				<a class="text-link" href="index.html#ubicacion">Ven con hambre <span aria-hidden="true">↗</span></a>
+			</section>
+
+			<section class="section-wrap py-5" id="opiniones" aria-labelledby="opiniones-title">
+				<div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4 pb-3 border-bottom border-warning">
+					<div>
+						<p class="eyebrow dark-eyebrow mb-2">Voces de la mesa</p>
+						<h2 id="opiniones-title">OPINIONES<br><em>DE EJEMPLO.</em></h2>
+					</div>
+					<p class="text-end text-danger fw-semibold mb-0">Muestras para sustituir por reseñas reales</p>
+				</div>
+				<div class="row g-3">
+					<div class="col-12 col-md-4">
+						<blockquote class="bg-light text-dark border border-warning p-4 h-100 mb-0">
+							<p class="text-danger text-end fs-5 mb-3" aria-label="5 de 5 estrellas">★★★★★</p>
+							<p class="mb-4">“Las papas de romero y la hamburguesa llegaron perfectas para compartir.”</p>
+							<footer class="border-top border-danger pt-3 text-end fw-semibold">Comensal 01</footer>
+						</blockquote>
+					</div>
+					<div class="col-12 col-md-4">
+						<blockquote class="bg-warning text-dark border border-danger p-4 h-100 mb-0">
+							<p class="text-danger text-end fs-5 mb-3" aria-label="5 de 5 estrellas">★★★★★</p>
+							<p class="mb-4">“La Ahumada tiene un sabor intenso y la malteada fue el cierre ideal.”</p>
+							<footer class="border-top border-danger pt-3 text-end fw-semibold">Comensal 02</footer>
+						</blockquote>
+					</div>
+					<div class="col-12 col-md-4">
+						<blockquote class="bg-primary text-white border border-warning p-4 h-100 mb-0">
+							<p class="text-warning text-end fs-5 mb-3" aria-label="5 de 5 estrellas">★★★★★</p>
+							<p class="mb-4">“Buen ambiente, porciones generosas y limonada fresca. Volvería.”</p>
+							<footer class="border-top border-warning pt-3 text-end fw-semibold">Comensal 03</footer>
+						</blockquote>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<aside class="offcanvas offcanvas-end specials-offcanvas" tabindex="-1" id="daily-specials" aria-labelledby="daily-specials-title">
+			<div class="offcanvas-header">
+				<div>
+					<p class="eyebrow">Hechos al fuego</p>
+					<h2 class="offcanvas-title" id="daily-specials-title">ESPECIALES<br>DEL DÍA.</h2>
+				</div>
+				<button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar especiales"></button>
+			</div>
+			<div class="offcanvas-body">
+				<p class="specials-intro">La selección de hoy: favoritos de la casa, preparados al momento.</p>
+				<div class="bg-warning text-dark border border-danger p-3 mb-4">
+					<p class="text-uppercase fw-bold mb-1">Especial del día</p>
+					<p class="mb-0">Pregunta por la selección especial disponible hoy.</p>
+				</div>
+				<article class="specials-dish">
+					<span class="specials-label">De la parrilla</span>
+					<div class="item-meta"><h3>La Brasa</h3><span>$189</span></div>
+					<p>Doble carne, cheddar, cebolla caramelizada y nuestra salsa de la casa.</p>
+				</article>
+				<article class="specials-dish">
+					<span class="specials-label">Para compartir</span>
+					<div class="item-meta"><h3>Papas de la casa</h3><span>$89</span></div>
+					<p>Doradas, con sal de romero.</p>
+				</article>
+				<article class="specials-drink">
+					<img src="media/bebida%201.png" alt="Refresco de cola con hielo" loading="lazy">
+					<div>
+						<span class="specials-label">Para acompañar</span>
+						<h3>Refresco</h3>
+						<p>Frío y burbujeante, ideal para acompañar.</p>
+					</div>
+				</article>
+			</div>
+		</aside>
+
+		<footer class="site-footer">
+			<a class="wordmark footer-mark" href="index.html#inicio">LA BRASA<span>CLUB</span></a>
+			<p>BUENAS HAMBURGUESAS.<br>BUENA GENTE.</p>
+			<span>© <span id="year"></span> LA BRASA CLUB</span>
+			<a href="index.html#ubicacion" class="back-top">VISÍTANOS</a>
+			<a href="#inicio" class="back-top">VOLVER ARRIBA ↑</a>
+		</footer>
+	</body>
+</html>
